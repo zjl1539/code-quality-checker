@@ -1,0 +1,7 @@
+{
+  "name": "code-quality-checker",
+  "description": "自动检查代码质量，按严重程度给出改进建议",
+  "version": "1.0.0",
+  "author": { "name": "Your Name" },
+  "license": "MIT"
+}
